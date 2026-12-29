@@ -1,0 +1,56 @@
+﻿.card {
+  width: 100%; max-width: 980px; padding: 28px 30px 22px; border: 1px solid #e9eaf0; border-radius: 18px;
+  background: #fff; box-shadow: 0 14px 36px rgba(34, 39, 66, 0.06); color: #25283a;
+}
+.header { display: flex; align-items: flex-start; justify-content: space-between; gap: 20px; }
+.eyebrow { margin: 0 0 8px; color: #84889a; font-size: 10px; font-weight: 750; letter-spacing: .14em; }
+.header h2 { margin: 0; font-size: 22px; letter-spacing: -.03em; }
+.subtitle { margin: 7px 0 0; color: #85899a; font-size: 13px; }
+.rangeControl { display: grid; gap: 5px; color: #84889a; font-size: 9px; font-weight: 750; letter-spacing: .08em; }
+.rangeControl select { min-width: 116px; padding: 9px 27px 9px 10px; border: 1px solid #e7e8ef; border-radius: 8px; background: #fafaff; color: #55596c; cursor: pointer; font: inherit; font-size: 12px; font-weight: 600; letter-spacing: 0; }
+.legend { display: flex; flex-wrap: wrap; gap: 8px 18px; margin: 22px 0 8px; }
+.legendItem { display: inline-flex; align-items: center; gap: 7px; padding: 0; border: 0; background: none; color: #55596c; cursor: pointer; font: inherit; font-size: 12px; transition: opacity .15s; }
+.muted { opacity: .38; }
+.dot { width: 8px; height: 8px; border-radius: 50%; }
+.chartScroll { width: 100%; overflow-x: auto; overflow-y: hidden; }
+.chart { display: block; min-width: 620px; max-width: none; height: 280px; }
+.grid { stroke: #eceef3; stroke-width: 1; }
+.axisText { fill: #9599a8; font: 11px system-ui, sans-serif; }
+.note { margin: 4px 0 0; color: #989baa; font-size: 11px; }
+.empty { display: grid; min-height: 190px; place-items: center; color: #989baa; font-size: 13px; text-align: center; }
+@media (max-width: 640px) { .card { padding: 22px 16px 18px; } .header h2 { font-size: 19px; } }
+
+.chartControls { display: flex; align-items: flex-start; gap: 10px; }
+@media (max-width: 640px) { .chartControls { gap: 6px; } .rangeControl select { min-width: 96px; padding-inline: 8px; } }
+.chartScroll { width: 100%; overflow: hidden; }
+.chart { width: 100%; min-width: 0; max-width: 100%; height: auto; }
+.labelDropdown { position: relative; color: #55596c; font-size: 12px; }
+.labelDropdown summary { display: inline-flex; align-items: center; gap: 12px; padding: 7px 10px; border: 1px solid #e7e8ef; border-radius: 8px; background: #fafaff; cursor: pointer; list-style: none; }
+.labelDropdown summary::-webkit-details-marker { display: none; }
+.labelMenu { position: absolute; z-index: 3; top: calc(100% + 6px); left: 0; display: grid; min-width: 190px; max-height: 240px; overflow-y: auto; padding: 6px; border: 1px solid #e6e8ef; border-radius: 10px; background: #fff; box-shadow: 0 12px 28px rgba(34, 39, 66, .14); }
+.labelOption { display: flex; align-items: center; gap: 8px; padding: 8px; border-radius: 6px; color: #55596c; cursor: pointer; font-size: 12px; }
+.labelOption:hover { background: #f6f6fb; }
+.labelOption input { margin: 0; accent-color: #6c5ce7; }
+.chartStats { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px; margin: 20px 0 14px; }
+.statCard { display: grid; gap: 4px; padding: 13px 15px; border: 1px solid #eef0f5; border-radius: 11px; background: #fafbfe; }
+.statCard span { color: #85899a; font-size: 10px; font-weight: 650; }
+.statCard strong { color: #282b40; font-size: 21px; line-height: 1.2; letter-spacing: -.03em; }
+.statCard small { color: #989baa; font-size: 10px; }
+@media (max-width: 440px) { .chartStats { gap: 8px; } .statCard { padding: 11px; } }
+.customRange { display: flex; gap: 8px; }
+.customRange input { min-width: 132px; padding: 8px 9px; border: 1px solid #e7e8ef; border-radius: 8px; background: #fafaff; color: #55596c; font: inherit; font-size: 11px; }
+@media (max-width: 760px) { .header { flex-wrap: wrap; } .chartControls { flex-wrap: wrap; } .customRange input { min-width: 110px; } }
+.chart { height: 280px; }
+@media (max-width: 640px) { .chart { height: 260px; } }
+
+.eyebrow { font-size: 12px; }
+.header h2 { font-size: 26px; }
+.subtitle { font-size: 15px; }
+.rangeControl { font-size: 11px; }
+.rangeControl select, .legendItem, .labelDropdown, .labelOption { font-size: 14px; }
+.axisText { font-size: 13px; }
+.note { font-size: 13px; }
+.empty { font-size: 15px; }
+.statCard span, .statCard small { font-size: 12px; }
+.statCard strong { font-size: 25px; }
+.customRange input { font-size: 13px; }
