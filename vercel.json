@@ -2,6 +2,7 @@
   "$schema": "https://openapi.vercel.sh/vercel.json",
   "rewrites": [
     { "source": "/task", "destination": "/index.html" },
+    { "source": "/task/", "destination": "/index.html" },
     { "source": "/task/assets/:path*", "destination": "/assets/:path*" },
     { "source": "/task/favicon.svg", "destination": "/favicon.svg" },
     { "source": "/task/:path*", "destination": "/index.html" }
